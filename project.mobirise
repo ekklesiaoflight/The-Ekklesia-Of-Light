@@ -76,10 +76,12 @@
       "settings": {
         "main": true,
         "title": "Home",
-        "meta_descr": "",
+        "meta_descr": "Living faith and teachings of Mani, the Apostle of Jesus Christ. Explore our creed, catechism, sacred texts, and spiritual practices.",
         "header_custom": "",
         "footer_custom": "",
-        "html_before": ""
+        "html_before": "",
+        "socialSharingUrl": "",
+        "meta_image": "@PROJECT_PATH@/assets/images/project-411manisealfinalperfect.png"
       },
       "components": [
         {
@@ -1468,7 +1470,8 @@
       "settings": {
         "title": "Practice for the Hearers",
         "order": "1",
-        "meta_descr": "This page details how the Manichean Hearers will practice the faith"
+        "meta_descr": "This page details how the Manichean Hearers will practice the faith",
+        "meta_image": "@PROJECT_PATH@/assets/images/project-411manisealfinalperfect.png"
       },
       "components": [
         {
@@ -2559,7 +2562,8 @@
       "settings": {
         "title": "On Manichean Holidays",
         "order": "3",
-        "meta_descr": "This page explains when and how to practice the Manichean \"Yimki\" Holidays."
+        "meta_descr": "This page explains when and how to practice the Manichean \"Yimki\" Holidays.",
+        "meta_image": "@PROJECT_PATH@/assets/images/project-411manisealfinalperfect.png"
       },
       "components": [
         {
@@ -3582,7 +3586,8 @@
       "settings": {
         "title": "Practice Of The Elect",
         "order": "2",
-        "meta_descr": "This page is dedicated to the Elect and what their practice in the modern day is like."
+        "meta_descr": "This page is dedicated to the Elect and what their practice in the modern day is like.",
+        "meta_image": "@PROJECT_PATH@/assets/images/project-411manisealfinalperfect.png"
       },
       "components": [
         {
@@ -4593,7 +4598,9 @@
     "page4.html": {
       "settings": {
         "title": "Resources Directory",
-        "order": "4"
+        "order": "4",
+        "meta_descr": "This page offers a selection of resources for the faithful and the researcher to investigate the religion and religious studies more thoroughly.",
+        "meta_image": "@PROJECT_PATH@/assets/images/project-411manisealfinalperfect.png"
       },
       "components": [
         {
@@ -5626,7 +5633,8 @@
     "page5.html": {
       "settings": {
         "title": "Catechism",
-        "order": "5"
+        "order": "5",
+        "meta_image": "@PROJECT_PATH@/assets/images/project-411manisealfinalperfect.png"
       },
       "components": [
         {
